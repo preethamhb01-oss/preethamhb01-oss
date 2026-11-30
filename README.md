@@ -19,8 +19,6 @@
 
 ## `01 / WHO AM I?`
 
-<img src="https://media.giphy.com/media/13HgwGs cả1q?cid=ecf05e47" width="1" alt=""/>
-
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2300&pause=700&color=C4B5FD&center=true&vCenter=true&width=750&lines=Hey%2C+I'm+Preetham+HB.;An+engineering+student+at+JSSATE%2C+Bengaluru.;Curious+about+how+software+works." alt="Animated about me title"/>
 
 </div>
