@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:020617,25:111827,55:312e81,80:6d28d9,100:06b6d4&text=PREETHAM%20HB&fontColor=E0F2FE&fontSize=64&fontAlignY=48&animation=twinkling&stroke=67E8F9&strokeWidth=1" alt="Animated neon profile banner"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=270&color=0:020617,25:111827,55:312e81,80:6d28d9,100:06b6d4&text=PREETHAM%20HB&fontColor=E0F2FE&fontSize=66&fontAlignY=38&animation=twinkling&desc=CODE%20%7C%20CREATE%20%7C%20KEEP%20LEARNING&descAlignY=59&descSize=17" alt="Animated neon profile banner"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=1900&pause=650&color=67E8F9&center=true&vCenter=true&width=850&lines=ENGINEERING+STUDENT;PYTHON+LEARNER+%7C+C+PROGRAMMING+LEARNER;I+LEARN+BY+BUILDING;CODE.+BREAK.+DEBUG.+LEARN." alt="Animated terminal introduction"/>
 
@@ -17,7 +17,7 @@
 
 <div align="center">
 
-## `01 / WHO AM I?`
+## `01 — THE PERSON BEHIND THE CODE`
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2300&pause=700&color=C4B5FD&center=true&vCenter=true&width=750&lines=Hey%2C+I'm+Preetham+HB.;An+engineering+student+at+JSSATE%2C+Bengaluru.;Curious+about+how+software+works." alt="Animated about me title"/>
 
@@ -52,7 +52,7 @@ I don't claim to know everything. This profile reflects what I've actually studi
 
 <div align="center">
 
-## `02 / WHAT I'VE LEARNED`
+## `02 — MY CURRENT TOOLKIT`
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2100&pause=600&color=22D3EE&center=true&vCenter=true&width=700&lines=Learning+in+public.;Progress+over+pretending.;Fundamentals+first." alt="Animated learning motto"/>
 
@@ -101,6 +101,8 @@ I don't claim to know everything. This profile reflects what I've actually studi
 
 <img src="https://skillicons.dev/icons?i=python,c,html,css,js,git,github,vscode&theme=dark" alt="Python C HTML CSS JavaScript Git GitHub and VS Code"/>
 
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2200&pause=650&color=67E8F9&center=true&vCenter=true&width=620&lines=PYTHON+%2B+C;WEB+FUNDAMENTALS;LEARNING+BY+BUILDING" alt="Animated technologies"/>
+
 <sub>Icons represent technologies I've studied or used; they are not a claim of professional proficiency.</sub>
 
 </div>
@@ -109,7 +111,13 @@ I don't claim to know everything. This profile reflects what I've actually studi
 
 <div align="center">
 
-## `03 / FEATURED WORK`
+## `03 — SELECTED WORK`
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2100&pause=650&color=67E8F9&center=true&vCenter=true&width=700&lines=MADE+WITH+CURIOSITY.;BUILT+ONE+STEP+AT+A+TIME.;MY+WORK.+MY+LEARNING.+MY+JOURNEY." alt="Animated selected work title"/>
+
+</div>
 
 <div align="center">
 
@@ -121,26 +129,29 @@ I don't claim to know everything. This profile reflects what I've actually studi
 <tr>
 <td width="58%" valign="top">
 
-### ✦ KNOW ME — Personal Website
+### ✦ KNOW ME
+**My personal website • Featured project**
 
-**My personal portfolio website**
+A place to bring my journey together — who I am, what I've studied, the projects I've worked on and how to connect with me.
 
-Know Me is my personal website project, created to bring my profile, academics, achievements, projects and ways to connect into one place.
-
-- Personal introduction and biodata
-- Academic background and achievements
-- Projects and social profile links
-- Resume access
-- Contact and feedback section
-- Animated, multi-page presentation
+| Inside the website | |
+|:---|:---|
+| Profile | Personal introduction and background |
+| Academics | Education details |
+| Achievements | Activities and milestones |
+| Projects | Selected work |
+| Resume | Resume access |
+| Connect | Social links and contact / feedback |
 
 <div align="left">
 
 <a href="https://github.com/preethamhb01-oss/Know-Me">
-<img src="https://img.shields.io/badge/VIEW%20KNOW%20ME%20PROJECT-OPEN%20ON%20GITHUB-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="View Know Me repository"/>
+<img src="https://img.shields.io/badge/EXPLORE-KNOW%20ME-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Explore Know Me repository"/>
 </a>
 
 </div>
+
+<sub>Repository link is provided here; a live deployment link will be added when its public URL is confirmed.</sub>
 
 </td>
 <td width="42%" align="center" valign="middle">
@@ -173,7 +184,7 @@ Know Me is my personal website project, created to bring my profile, academics, 
 
 <div align="center">
 
-## `04 / GITHUB ACTIVITY`
+## `04 — THE BUILD LOG`
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2200&pause=650&color=67E8F9&center=true&vCenter=true&width=600&lines=Every+commit+is+a+learning+step.;Keep+showing+up." alt="Animated activity heading"/>
 
@@ -188,7 +199,7 @@ Know Me is my personal website project, created to bring my profile, academics, 
 
 <div align="center">
 
-## `05 / CONTRIBUTION TRAIL`
+## `05 — CONSISTENCY IN MOTION`
 
 <img src="https://raw.githubusercontent.com/preethamhb01-oss/preethamhb01-oss/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution snake"/>
 
@@ -198,7 +209,7 @@ Know Me is my personal website project, created to bring my profile, academics, 
 
 <div align="center">
 
-## `06 / WHAT'S NEXT`
+## `06 — THE ROAD AHEAD`
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2200&pause=700&color=34D399&center=true&vCenter=true&width=650&lines=Strengthen+Python.;Keep+practising+C.;Build+better+projects.;DSA%3A+next+learning+milestone." alt="Animated next steps"/>
 
@@ -215,7 +226,7 @@ Know Me is my personal website project, created to bring my profile, academics, 
 
 <div align="center">
 
-## `07 / FIND ME`
+## `07 — LET'S CONNECT`
 
 <a href="https://github.com/preethamhb01-oss"><img src="https://img.shields.io/badge/GitHub-0B1020?style=for-the-badge&logo=github&logoColor=67E8F9" alt="GitHub"/></a>
 <a href="https://www.linkedin.com/in/preetham-h-b-752254421/"><img src="https://img.shields.io/badge/LinkedIn-0B1020?style=for-the-badge&logo=linkedin&logoColor=67E8F9" alt="LinkedIn"/></a>
