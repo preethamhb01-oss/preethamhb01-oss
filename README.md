@@ -138,7 +138,7 @@ I enjoy understanding how things work, experimenting with ideas and turning what
 </div>
 
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2500&pause=700&color=34D399&center=true&vCenter=true&width=700&lines=Consistency+over+短cuts.;Every+bug+is+a+chance+to+understand+more.;One+step+better+than+yesterday." alt="Animated learning motivation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2500&pause=700&color=34D399&center=true&vCenter=true&width=700&lines=Consistency+over+shortcuts.;Every+bug+is+a+chance+to+understand+more.;One+step+better+than+yesterday." alt="Animated learning motivation"/>
 </div>
 
 ---
