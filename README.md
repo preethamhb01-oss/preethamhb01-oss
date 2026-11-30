@@ -109,54 +109,65 @@ I don't claim to know everything. This profile reflects what I've actually studi
 
 <div align="center">
 
-## `03 / THINGS I'VE BUILT`
+## `03 / FEATURED WORK`
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2200&pause=700&color=A78BFA&center=true&vCenter=true&width=650&lines=Small+projects.+Real+practice.;Turning+concepts+into+working+code." alt="Animated project heading"/>
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2200&pause=650&color=67E8F9&center=true&vCenter=true&width=720&lines=Ideas+deserve+to+be+seen.;A+personal+website+built+to+present+my+journey.;Projects+are+where+learning+becomes+real." alt="Animated featured work heading"/>
 
 </div>
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="58%" valign="top">
 
-### 🏥 Munnade
+### ✦ KNOW ME — Personal Website
 
-A college ideathon project / website concept focused on helping people navigate hospital-related services.
+**My personal portfolio website**
 
-[Open repository](https://github.com/preethamhb01-oss/munnade.hackathon)
+Know Me is my personal website project, created to bring my profile, academics, achievements, projects and ways to connect into one place.
 
-</td>
-<td width="50%" valign="top">
+- Personal introduction and biodata
+- Academic background and achievements
+- Projects and social profile links
+- Resume access
+- Contact and feedback section
+- Animated, multi-page presentation
 
-### 👤 Know-Me
+<div align="left">
 
-A personal portfolio website project to present my background, learning and work.
+<a href="https://github.com/preethamhb01-oss/Know-Me">
+<img src="https://img.shields.io/badge/VIEW%20KNOW%20ME%20PROJECT-OPEN%20ON%20GITHUB-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="View Know Me repository"/>
+</a>
 
-[Open repository](https://github.com/preethamhb01-oss/Know-Me)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🐍 Python Practice
-
-A collection of Python learning exercises and practice programs.
-
-[Open repository](https://github.com/preethamhb01-oss/PYTHON-PRACTICE)
+</div>
 
 </td>
-<td width="50%" valign="top">
+<td width="42%" align="center" valign="middle">
 
-### 🧮 PyCalc
+<img src="https://media.giphy.com/media/3oKIPnAiaMCws8nOsE/giphy.gif" width="100%" alt="Animated digital portfolio and web development visual"/>
 
-A calculator project created as part of my programming practice.
-
-[Open repository](https://github.com/preethamhb01-oss/PyCalc)
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2000&pause=600&color=A78BFA&center=true&vCenter=true&width=360&lines=KNOW+ME;MY+PROFILE.+MY+WORK.+MY+JOURNEY." alt="Animated Know Me title"/>
 
 </td>
 </tr>
 </table>
+
+<div align="center">
+
+### More projects
+
+<a href="https://github.com/preethamhb01-oss/munnade.hackathon">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=preethamhb01-oss&repo=munnade.hackathon&theme=tokyonight&hide_border=true&border_radius=14" alt="Munnade project card"/>
+</a>
+<a href="https://github.com/preethamhb01-oss/PYTHON-PRACTICE">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=preethamhb01-oss&repo=PYTHON-PRACTICE&theme=tokyonight&hide_border=true&border_radius=14" alt="Python Practice project card"/>
+</a>
+<a href="https://github.com/preethamhb01-oss/PyCalc">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=preethamhb01-oss&repo=PyCalc&theme=tokyonight&hide_border=true&border_radius=14" alt="PyCalc project card"/>
+</a>
+
+</div>
 
 ---
 
