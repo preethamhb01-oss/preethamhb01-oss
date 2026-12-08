@@ -62,6 +62,8 @@ A student-focused platform concept exploring learning support, career discovery 
 
 ### 02. Way Health
 
+SHORTLISTED WITH THIS PROJECT @ IDEATHON
+
 **Category:** Healthcare technology concept  
 **Format:** Multi-page frontend prototype
 
@@ -101,26 +103,7 @@ A personal website project created to present my profile, work, interests and se
   <a href="https://know-me-as-preethamhb.netlify.app/projects"><img src="https://img.shields.io/badge/OPEN%20PORTFOLIO-594A8B?style=for-the-badge" alt="Open KNOW ME portfolio" /></a>
 </div>
 
-### 05. BunkWell
 
-**Category:** Student utility concept  
-**Format:** Early-stage project idea
-
-A student-focused concept exploring campus-related utilities and attendance awareness. The scope and functionality are still being developed.
-
-### 06. Ad-Free Song Player
-
-**Category:** Digital media concept  
-**Format:** Early-stage product idea
-
-A concept for a streamlined music-listening experience with an emphasis on a clean interface and user-friendly media discovery. Any future implementation would need to respect music licensing and platform requirements.
-
-### 07. Sperm
-
-**Category:** Experimental project concept  
-**Format:** Early-stage exploration
-
-An experimental project currently at the concept stage. A detailed description will be added when the scope and intended functionality are finalized.
 
 ---
 
