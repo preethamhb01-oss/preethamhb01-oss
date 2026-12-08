@@ -32,14 +32,42 @@ I am an engineering student interested in software development, problem-solving 
 
 <div align="center">
 
-  <img src="https://skillicons.dev/icons?i=python,html,css,js,git,github,vscode&theme=dark" alt="Python, HTML, CSS, JavaScript, Git, GitHub and Visual Studio Code" />
+  <img src="https://skillicons.dev/icons?i=c,python,html,css,js,git,github,vscode&theme=dark" alt="C, Python, HTML, CSS, JavaScript, Git, GitHub and Visual Studio Code" />
 
   <br/><br/>
 
-  <img src="https://img.shields.io/badge/Python-Currently%20Learning-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python currently learning" />
+  <strong>Programming & Web Development</strong><br/>
+  <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+
+  <br/><br/>
+
+  <strong>Tools & Version Control</strong><br/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" />
+
+  <br/><br/>
+
+  <strong>AI & Emerging Technologies</strong><br/>
+  <img src="https://img.shields.io/badge/Prompt%20Engineering-6B46C1?style=flat-square&logo=openai&logoColor=white" alt="Prompt Engineering" />
+  <img src="https://img.shields.io/badge/Generative%20AI-412991?style=flat-square&logo=openai&logoColor=white" alt="Generative AI" />
+  <img src="https://img.shields.io/badge/LLM%20Fundamentals-0A7EA4?style=flat-square" alt="Large language model fundamentals" />
+  <img src="https://img.shields.io/badge/Machine%20Learning-Exploring-2E8B57?style=flat-square" alt="Machine learning exploring" />
+  <img src="https://img.shields.io/badge/Deep%20Learning-Exploring-5B5BD6?style=flat-square" alt="Deep learning exploring" />
+
+  <br/><br/>
+
+  <img src="https://img.shields.io/badge/OpenAI-AI%20Tools-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI AI tools" />
+  <img src="https://img.shields.io/badge/ChatGPT-Exploring-10A37F?style=flat-square&logo=openai&logoColor=white" alt="ChatGPT" />
+
+  <br/><br/>
+
   <img src="https://img.shields.io/badge/Object--Oriented%20Programming-Practising-5B5BD6?style=flat-square" alt="Object oriented programming practising" />
   <img src="https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-In%20Progress-087E8B?style=flat-square" alt="Data structures and algorithms in progress" />
-  <img src="https://img.shields.io/badge/Frontend-Exploring-AD5CA5?style=flat-square" alt="Frontend exploring" />
 
 </div>
 
