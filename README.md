@@ -1,113 +1,148 @@
-# Hey, I'm Preetham H B 👋
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!--                         PREETHAM H B                            -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Engineering+Student;Biology+%2F+PCB+Background;Python+Developer+in+Progress;Building+Ideas+Into+Prototypes" alt="Typing animation" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Student-Engineering-blue?style=for-the-badge" alt="Engineering student" />
-  <img src="https://img.shields.io/badge/Background-Biology-green?style=for-the-badge" alt="Biology background" />
-  <img src="https://img.shields.io/badge/Focus-Learning%20%26%20Building-purple?style=for-the-badge" alt="Learning and building" />
-</p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,45:312e81,100:0ea5e9&height=210&section=header&text=PREETHAM%20H%20B&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Curious%20Mind%20%E2%80%A2%20Builder%20in%20Progress&descAlignY=60&descSize=17" width="100%" alt="Preetham H B profile banner" />
 
-## 🧬 About Me
+  <h3>🧬 Biology roots. 💻 Engineering mindset. 🚀 Ideas in motion.</h3>
 
-- 🎓 Engineering student with a Biology / PCB academic background.
-- 💻 Learning programming by building projects and solving problems.
-- 🐍 Currently strengthening Python, Object-Oriented Programming and Data Structures & Algorithms.
-- 🌐 Exploring frontend development with HTML, CSS and JavaScript.
-- 🏆 Hackathon and ideathon participant; worked on concepts with Team Fab Four.
-- 🚀 Interested in turning everyday problems into useful digital products.
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=38BDF8&center=true&vCenter=true&width=650&lines=Engineering+Student;Biology+%2F+PCB+Background;Python+%26+Web+Development+Learner;Turning+Ideas+Into+Prototypes" alt="Typing introduction" />
 
-> From Biology to Technology — curious about how science, logic and code can work together.
+  <br/>
 
-## 🛠️ Skills & Technologies
+  <a href="https://know-me-as-preethamhb.netlify.app/projects"><img src="https://img.shields.io/badge/Portfolio-KNOW%20ME-8b5cf6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://github.com/preethamhb01-oss"><img src="https://img.shields.io/badge/GitHub-Follow-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/preetham-h-b-752254421/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,html,css,js,git,github,vscode" alt="Python, HTML, CSS, JavaScript, Git, GitHub and VS Code" />
-</p>
-
-**Currently learning:** Python OOP · DSA · Problem-solving · Frontend development · Software design fundamentals
-
-## 🚀 Projects & Concepts
-
-These are student projects, early-stage concepts and frontend prototypes. Some features use demo data; they are learning projects, not production-ready services or launched startups.
-
-### 1. Munnade — Learning & Student Platform Concept
-
-A student-focused concept exploring learning support, career guidance and skill development.
-
-<p align="center">
-  <a href="https://munnade-by-fabfour.netlify.app/">
-    <img src="https://image.thum.io/get/width/1200/crop/750/https://munnade-by-fabfour.netlify.app/" width="90%" alt="Munnade website preview" />
-  </a>
-</p>
-<p align="center"><a href="https://munnade-by-fabfour.netlify.app/"><img src="https://img.shields.io/badge/Visit-Munnade-blue?style=for-the-badge" alt="Visit Munnade" /></a></p>
-
-### 2. Way Health — Healthcare Platform Concept
-
-A universal healthcare website prototype exploring hospital information, doctor availability, blood-bank information and patient assistance.
-
-<p align="center">
-  <a href="https://way-health.netlify.app/">
-    <img src="https://image.thum.io/get/width/1200/crop/750/https://way-health.netlify.app/" width="90%" alt="Way Health website preview" />
-  </a>
-</p>
-<p align="center"><a href="https://way-health.netlify.app/"><img src="https://img.shields.io/badge/Visit-Way%20Health-green?style=for-the-badge" alt="Visit Way Health" /></a></p>
-
-### 3. Eco-Perks — Sustainability Concept
-
-A digital concept exploring rewards and engagement to encourage environmentally responsible habits.
-
-<p align="center">
-  <a href="https://idtm-model.netlify.app/">
-    <img src="https://image.thum.io/get/width/1200/crop/750/https://idtm-model.netlify.app/" width="90%" alt="Eco-Perks website preview" />
-  </a>
-</p>
-<p align="center"><a href="https://idtm-model.netlify.app/"><img src="https://img.shields.io/badge/Visit-Eco--Perks-brightgreen?style=for-the-badge" alt="Visit Eco-Perks" /></a></p>
-
-### 4. KNOW ME — Personal Website
-
-A personal website / portfolio experiment presenting my background, projects and online presence.
-
-<p align="center"><a href="https://know-me-as-preethamhb.netlify.app/projects"><img src="https://img.shields.io/badge/Visit-KNOW%20ME-orange?style=for-the-badge" alt="Visit KNOW ME" /></a></p>
-
-### 5. BunkWell — Student Utility Concept
-
-An early-stage student-life idea exploring useful campus and attendance-related utilities.
-
-### 6. Ad-Free Media Player — Media Experience Concept
-
-A concept for a student-friendly media hub focused on discovering and organizing educational media and personal content. Any future implementation will respect content ownership and platform rules.
-
-### 7. Sperm — Experimental Project Concept
-
-An experimental project idea currently in the concept / exploration stage.
-
-## 🌐 Find Me Around the Web
-
-<p align="center">
-  <a href="https://github.com/preethamhb01-oss"><img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/preetham-h-b-752254421/"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
-  <a href="https://www.instagram.com/eg.preethamhb/"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://x.com/PREETHAMPR99721"><img src="https://img.shields.io/badge/X-Follow-black?style=for-the-badge&logo=x" alt="X" /></a>
-</p>
-
-<p align="center">
-  <a href="https://know-me-as-preethamhb.netlify.app/projects"><strong>🌐 Visit my personal website — KNOW ME</strong></a>
-</p>
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=preethamhb01-oss&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=preethamhb01-oss&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most used languages" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=preethamhb01-oss&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-</p>
+</div>
 
 ---
 
-<p align="center"><strong>“Great things are built one idea, one experiment and one line of code at a time.”</strong></p>
-<p align="center">Thanks for visiting my profile! ⭐</p>
+## 👋 A little about me
+
+Hey! I'm **Preetham**, an engineering student with an academic background in **Biology / PCB**. I enjoy exploring how technology can solve everyday problems, learning by building, and turning rough ideas into working prototypes.
+
+- 🧠 Curious about science, technology, product thinking and problem-solving.
+- 🐍 Learning **Python**, OOP and Data Structures & Algorithms.
+- 🌐 Exploring **HTML, CSS and JavaScript**.
+- 🏆 Hackathon / ideathon participant with **Team Fab Four**.
+- 🌱 Currently focused on improving my fundamentals, one project at a time.
+
+> *From Biology to Technology — a different starting point, the same curiosity.*
+
+## ⚙️ Tech stack & learning path
+
+<div align="center">
+
+  <h4>TOOLS I USE</h4>
+  <img src="https://skillicons.dev/icons?i=python,html,css,js,git,github,vscode&theme=dark" alt="Python, HTML, CSS, JavaScript, Git, GitHub and VS Code" />
+
+  <br/><br/>
+
+  <img src="https://img.shields.io/badge/Python-Learning-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/OOP-Practicing-7c3aed?style=flat-square" alt="OOP" />
+  <img src="https://img.shields.io/badge/DSA-In%20Progress-0891b2?style=flat-square" alt="DSA" />
+  <img src="https://img.shields.io/badge/Frontend-Exploring-e879f9?style=flat-square" alt="Frontend" />
+
+</div>
+
+## 🚀 Projects & experiments
+
+These projects represent my learning journey: student builds, early-stage concepts and frontend prototypes. **They are not presented as launched startups or production-ready platforms.** Some demonstrations use sample data or frontend-only functionality.
+
+### 01 · Munnade
+**Learning & student platform concept**
+
+Exploring a student-focused platform around learning support, career discovery and skill development.
+
+<div align="center">
+  <a href="https://munnade-by-fabfour.netlify.app/">
+    <img src="https://image.thum.io/get/width/1100/crop/650/https://munnade-by-fabfour.netlify.app/" width="92%" alt="Munnade website preview — click to visit" />
+  </a>
+  <br/>
+  <a href="https://munnade-by-fabfour.netlify.app/"><img src="https://img.shields.io/badge/OPEN%20PROJECT-2563eb?style=for-the-badge&logo=netlify&logoColor=white" alt="Open Munnade" /></a>
+</div>
+
+### 02 · Way Health
+**Healthcare platform concept**
+
+A universal hospital website prototype exploring hospital information, doctor availability, blood-bank information and patient assistance.
+
+<div align="center">
+  <a href="https://way-health.netlify.app/">
+    <img src="https://image.thum.io/get/width/1100/crop/650/https://way-health.netlify.app/" width="92%" alt="Way Health website preview — click to visit" />
+  </a>
+  <br/>
+  <a href="https://way-health.netlify.app/"><img src="https://img.shields.io/badge/OPEN%20PROJECT-059669?style=for-the-badge&logo=netlify&logoColor=white" alt="Open Way Health" /></a>
+</div>
+
+### 03 · Eco-Perks
+**Sustainability concept**
+
+A digital concept exploring how rewards and engagement might encourage environmentally responsible habits.
+
+<div align="center">
+  <a href="https://idtm-model.netlify.app/">
+    <img src="https://image.thum.io/get/width/1100/crop/650/https://idtm-model.netlify.app/" width="92%" alt="Eco-Perks website preview — click to visit" />
+  </a>
+  <br/>
+  <a href="https://idtm-model.netlify.app/"><img src="https://img.shields.io/badge/OPEN%20PROJECT-16a34a?style=for-the-badge&logo=netlify&logoColor=white" alt="Open Eco-Perks" /></a>
+</div>
+
+### 04 · KNOW ME
+**Personal website / portfolio**
+
+A personal web project presenting my background, projects and online presence.
+
+<div align="center">
+  <a href="https://know-me-as-preethamhb.netlify.app/projects"><img src="https://img.shields.io/badge/EXPLORE%20MY%20WEBSITE-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explore KNOW ME" /></a>
+</div>
+
+### 05 · BunkWell
+**Student utility concept**
+
+An early-stage idea exploring useful student-life and campus-related utilities.
+
+### 06 · Ad-Free Media Player
+**Media experience concept**
+
+An idea for a cleaner media experience focused on discovering and organizing educational media and personal content.
+
+### 07 · Sperm
+**Experimental concept**
+
+An early-stage experimental project. More details will be added as the concept develops.
+
+---
+
+## 📈 GitHub at a glance
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=preethamhb01-oss&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=a78bfa" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=preethamhb01-oss&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8" alt="Most used languages" />
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=preethamhb01-oss&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=a78bfa&currStreakLabel=38bdf8" alt="GitHub contribution streak" />
+</div>
+
+---
+
+## 🌐 Find me around the web
+
+<div align="center">
+  <a href="https://github.com/preethamhb01-oss"><img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/preetham-h-b-752254421/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/eg.preethamhb/"><img src="https://img.shields.io/badge/Instagram-C13584?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://x.com/PREETHAMPR99721"><img src="https://img.shields.io/badge/X-111827?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <br/><br/>
+  <a href="https://know-me-as-preethamhb.netlify.app/projects"><strong>🌐 KNOW ME — Personal Website</strong></a>
+</div>
+
+<div align="center">
+  <br/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:312e81,100:0f172a&height=110&section=footer" width="100%" alt="Footer banner" />
+  <sub>“Stay curious. Keep building. Let the work speak.”</sub>
+  <br/><br/>
+  <sub>Thanks for stopping by! ⭐</sub>
+</div>
