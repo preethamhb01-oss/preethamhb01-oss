@@ -21,10 +21,12 @@
 I am an engineering student interested in software development, problem-solving and building practical digital experiences. I learn by strengthening programming fundamentals, experimenting with new technologies and developing project prototypes.
 
 - Currently learning Python, Object-Oriented Programming and Data Structures & Algorithms.
-- Exploring frontend development using HTML, CSS and JavaScript.
+- Exploring Web Development , .
 - Practising Git, GitHub and collaborative project workflows.
 - Participated in hackathon and ideathon activities as part of Team Fab Four.
 - Interested in product development, technology and turning ideas into useful solutions.
+- Founder and Leader of the "Fab Four " team .
+- 
 
 ## Technical Skills
 
