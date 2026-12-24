@@ -33,33 +33,33 @@
 ## About Me
 
 
--name: Preetham H B
--location: Bengaluru, Karnataka, India
--education: Computer Science Engineering
--college: JSS Academy of Technical Education, Bengaluru
--role: Engineering Student & Developer
--team: Fab Four
--position: Founder & Team Leader
+-name: Preetham H B.
+-location: Bengaluru, Karnataka, India.
+-education: Computer Science Engineering.
+-college: JSS Academy of Technical Education, Bengaluru.
+-role: Engineering Student & Developer.
+-team: Fab Four.
+-position: Founder & Team Leader.
 
 current_focus:
-  - Software Development
-  - Python & Object-Oriented Programming
-  - Frontend Web Development
-  - Data Structures & Algorithms
-  - Artificial Intelligence
+  - Software Development.
+  - Python & Object-Oriented Programming.
+  - Frontend Web Development.
+  - Data Structures & Algorithms.
+  - Artificial Intelligence.
 
 interests:
-  - Generative AI
-  - Machine Learning
-  - Deep Learning
-  - Product Development
-  - Innovation & Entrepreneurship
+  - Generative AI.
+  - Machine Learning.
+  - Deep Learning.
+  - Product Development.
+  - Innovation & Entrepreneurship.
 
 opportunities:
-  - Frontend Development Internships
-  - Software Engineering Internships
-  - Industrial Exposure
-  - Collaborative Projects
+  - Frontend Development Internships.
+  - Software Engineering Internships.
+  - Industrial Exposure.
+  - Collaborative Projects.
 
 
 - Currently pursuing Computer Science Engineering.
