@@ -31,15 +31,9 @@
 ---
 
 ## About Me
+Preetham HB
+1st Year CSE Student @JSSATE-Bengaluru
 
-my_details:
-  -name: Preetham H B.
-  -location: Bengaluru, Karnataka, India.
-  -education: Computer Science Engineering.
-  -college: JSS Academy of Technical Education, Bengaluru.
-  -role: Engineering Student & Developer.
-  -team: Fab Four.
-  -position: Founder & Team Leader.
 
 current_focus:
   - Software Development.
