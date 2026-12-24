@@ -31,8 +31,10 @@
 ---
 
 ## About Me
+---
 Preetham HB
 1st Year CSE Student @JSSATE-Bengaluru
+---
 
 
 current_focus:
