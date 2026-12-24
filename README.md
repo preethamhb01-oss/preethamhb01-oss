@@ -32,7 +32,7 @@
 
 ## About Me
 
-```yaml
+
 name: Preetham H B
 location: Bengaluru, Karnataka, India
 education: Computer Science Engineering
@@ -60,7 +60,7 @@ opportunities:
   - Software Engineering Internships
   - Industrial Exposure
   - Collaborative Projects
-```
+
 
 - Currently pursuing Computer Science Engineering.
 - Passionate about software development and technology-driven innovation.
@@ -209,8 +209,9 @@ PLAY CODE is a programming platform designed to bring coding practice, problem-s
 
 <div align="center">
 
-<a href="https://get-aiims-by-preehb.netlify.app/">
-<img width="100%" src="https://image.thum.io/get/width/1200/crop/650/https://get-aiims-by-preehb.netlify.app/" alt="GET-AIIMS Preview"/>
+<a href="https://get-aiims-by-preethamhb1.netlify.app/">
+<img width="100%" src="<img width="1887" height="932" alt="Screenshot 2026-12-25 011249" src="https://github.com/user-attachments/assets/4f5be84e-6dac-4f3e-89aa-4061139bf821" />
+" alt="GET-AIIMS Preview"/>
 </a>
 
 </div>
