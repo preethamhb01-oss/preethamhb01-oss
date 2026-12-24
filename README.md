@@ -33,13 +33,13 @@
 ## About Me
 
 
-name: Preetham H B
-location: Bengaluru, Karnataka, India
-education: Computer Science Engineering
-college: JSS Academy of Technical Education, Bengaluru
-role: Engineering Student & Developer
-team: Fab Four
-position: Founder & Team Leader
+-name: Preetham H B
+-location: Bengaluru, Karnataka, India
+-education: Computer Science Engineering
+-college: JSS Academy of Technical Education, Bengaluru
+-role: Engineering Student & Developer
+-team: Fab Four
+-position: Founder & Team Leader
 
 current_focus:
   - Software Development
@@ -233,7 +233,7 @@ GET-AIIMS is a web project developed as part of my practical exploration of digi
 
 <div align="center">
 
-<a href="https://get-aiims-by-preehb.netlify.app/">
+<a href="https://get-aiims-by-preethamhb1.netlify.app/">
 <img src="https://img.shields.io/badge/LAUNCH%20GET--AIIMS-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
